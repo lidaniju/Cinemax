@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Chango&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Chango;
+    background: #740f0f;
+    color: rgb(31, 28, 26);
+    margin: 12px;
+}
+.container{
+    background-color: #926e6e;
+}
+nav{
+    position: fixed;
+    width: 100%;
+    background: transparent;
+    color: white;
+    display: flex;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+    align-items: center;
+    padding: 16px 32px;
+    justify-content: space-around;
+}
+nav.scrolled {
+    background: #c7a124;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+nav .logo {
+    font-weight: bold;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+nav ul li a:hover {
+    color: #1b3850;
+}
+
